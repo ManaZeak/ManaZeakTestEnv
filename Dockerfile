@@ -1,4 +1,4 @@
-FROM eclipse-temurin:21-jdk-alpine
+FROM eclipse-temurin:25-jdk-alpine
 RUN apk add maven curl git firefox chromium icu-libs simdjson --no-cache
 RUN apk add nodejs-current  --repository="http://dl-cdn.alpinelinux.org/alpine/edge/community" --no-cache
 RUN mkdir -p /resources/avatars/
